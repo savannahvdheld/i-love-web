@@ -1,14 +1,24 @@
 /* CSS */
 body{
   background-color: rgb(199, 224, 237);
+
+  @font-face {
+    font-family: ;
+    src: url();
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6{
+    font-size: 14px;
+  }
 }
 
 div{
   margin-left:2%;
-}
-nav{
-  /* grid-template-rows; */
-  border-radius:20px;
 }
 
 header{
@@ -16,18 +26,37 @@ header{
   justify-items: center;
   position: sticky;
   z-index: 0;
+  top: 0;
   grid-template-columns: 1fr 4fr 1fr;
   background: #ffffff;
   border-radius: 10px;
+  padding: 1em;
 
+  nav{
+    grid-column: 2; 
+
+      /* STYLING SETTINGS klik baarheid*/
+  &.settings{
+    &:not(:has(tab-section-target)) #account_settings{
+      display: block;
+    }
+  }
+  }
+    /* Dit zorgt ervoor dat de hover kleur boven de tekst highlight waar de gebruiker op klikt */
+    &:has(#account_settings:target) a[href="#account_settings"],
+    &:has(#privacy:target) a[href="#privacy"],
+    &:has(#preferences:target) a[href="#preferences"] {
+      box-shadow: 0px -5px 0px var(--l800-night-rider);
+    }
 }
 
 .sidebar ul {
   list-style: none;
   margin: 0;
   padding: 0;
+  display: flex;
+  flex-wrap: wrap;
 }
-
 .sidebar a {
   display: block;
   padding: 0.5rem 1rem;
@@ -39,4 +68,17 @@ header{
 .sidebar a:hover {
   background: #66c7b4;
 }
+
+
+/*styling navigatie bar hover effect*/
+.tabsectie{
+  display: none;
+  
+  &:target{
+    display: block;
+  }
+}
+
+
+
 
