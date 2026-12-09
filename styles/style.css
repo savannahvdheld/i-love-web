@@ -46,12 +46,9 @@ header{
   }
   }
     /* Dit zorgt ervoor dat de hover kleur boven de tekst highlight waar de gebruiker op klikt */
-    &:has(#account_settings:target) a[href="#account_settings"],
-    &:has(#privacy:target) a[href="#privacy"],
-    &:has(#preferences:target) a[href="#preferences"] {
       box-shadow: 0px -5px 0px var(--l800-night-rider);
     }
-}
+
 
 .sidebar ul {
   list-style: none;
@@ -84,5 +81,23 @@ header{
 }
 
 
+/* event properties */
+.knop{
+  border-radius: 4px;
+  margin: 15px;
+  padding: 15px;
+  cursor: pointer;
 
+  &:hover{
+    background-color: gray;
+    color: white;
+  }
+}
 
+.info{
+  display: none;
+}
+
+.info-visible {
+    display: block;
+}
