@@ -1,0 +1,40 @@
+<form>
+    <input type="search" required>
+    <fieldset>
+        <!-- <legend> Selecteer een optie</legend>
+        <label><input type="radio" name="option" required>Optie 1</label>
+        <label><input type="radio" name="option" required>Optie 2</label>
+        <label><input type="radio" name="option" required>Optie 3</label> -->
+        
+
+    </fieldset>
+    <button type="submit" value="verstuur">hallo</button>
+</form>
+
+<!-- <form><fieldset>
+    <legend><input type="search" name="opties" required>Optie 1</legend>
+    <legend><input type="search" name="opties" required>Optie 2</legend>
+    <legend><input type="search" name="opties" required>Optie 3</legend>
+
+    <input type="submit" value="verstuur">
+</fieldset>
+</form> -->
+<script>
+let inputElement = document.querySelector('input');
+
+inputElement.addEventListener('invalid', function(ev){
+
+inputElement.setCustomValidity('Vul hier iets in');
+});
+
+</script>
+<style>
+    input:user-invalid{
+        background-color: red;
+    }
+
+    input:user-valid{
+        background-color: green;
+    }
+</style>
+
