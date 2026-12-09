@@ -8,29 +8,35 @@
         
 
     </fieldset>
-    <button type="submit" value="verstuur">hallo</button>
+    <button type="submit" value="verstuur">Verstuur</button>
 </form>
 
-<!-- <form><fieldset>
-    <legend><input type="search" name="opties" required>Optie 1</legend>
-    <legend><input type="search" name="opties" required>Optie 2</legend>
-    <legend><input type="search" name="opties" required>Optie 3</legend>
+<form>
+    <fieldset>
+        <legend>hoevaak ga je klikken</legend>
+        <label><input type="radio" name="opties" required>klik hier</label>
+        <label><input type="radio" name="opties" required>klik hier ook</label>
+        <label><input type="radio" name="opties" required>en klik ook hier</label>
+    </fieldset>
 
-    <input type="submit" value="verstuur">
-</fieldset>
-</form> -->
+    <button type="submit" value="verstuur">Verstuur</button>
+</form>
+
 <script>
 let inputElement = document.querySelector('input');
 
 inputElement.addEventListener('invalid', function(ev){
 
-inputElement.setCustomValidity('Vul hier iets in');
+inputElement.setCustomValidity('dit mag niet leegblijven hoor... vul maar iets in');
 });
 
 </script>
 <style>
+    body{
+        background-color: paleturquoise;
+    }
     input:user-invalid{
-        background-color: red;
+        background-color: pink;
     }
 
     input:user-valid{
